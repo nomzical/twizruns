@@ -1,0 +1,15 @@
+{
+  "name": "twizruns-server",
+  "version": "1.0.0",
+  "description": "Lightweight 10+ player real-time WebSocket server for TwizRuns",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
